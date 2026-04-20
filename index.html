@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Smart Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 TaskFlow</h1>
+            <p class="subtitle">Organize your day, one task at a time</p>
+        </header>
+ 
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="What needs to be done?" />
+            <button id="addBtn" onclick="addTask()">Add Task</button>
+        </div>
+ 
+        <div class="filter-section">
+            <button class="filter-btn active" onclick="filterTasks('all')">All</button>
+            <button class="filter-btn" onclick="filterTasks('active')">Active</button>
+            <button class="filter-btn" onclick="filterTasks('completed')">Completed</button>
+        </div>
+ 
+        <div class="stats">
+            <span id="totalTasks">0 tasks</span>
+            <span id="completedTasks">0 completed</span>
+        </div>
+ 
+        <ul id="taskList"></ul>
+ 
+        <div class="footer">
+            <p>💾 All data saved locally in your browser</p>
+        </div>
+    </div>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
+ 
